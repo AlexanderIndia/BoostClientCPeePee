@@ -9,7 +9,8 @@ project "Core"
 
    includedirs
    {
-      "Source"
+      "Source",
+	  "C:/Users/IDR/Documents/Programming/C++/boost_1_90_0/boost_1_90_0"
    }
 
    targetdir ("../Binaries/" .. OutputDir .. "/%{prj.name}")

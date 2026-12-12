@@ -10,8 +10,8 @@ project "App"
    includedirs
    {
       "Source",
-
-	  -- Include Core
+	  "C:/Users/IDR/Documents/Programming/C++/OpenCV/opencv/build/include",
+	  "C:/Users/IDR/Documents/Programming/C++/boost_1_90_0/boost_1_90_0",
 	  "../Core/Source"
    }
 
